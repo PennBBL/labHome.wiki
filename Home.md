@@ -1,1 +1,1 @@
-Welcome to the labhome wiki!
+Welcome to the BBL imaging team on boarding wiki!! In the wikis associated with this repository you will find general information for new and current lab members. These pages are "by us and for us" so suggest and add content as the need arises.
