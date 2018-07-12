@@ -9,25 +9,27 @@ Make sure your sample selection procedure is written as code (not done manually)
 
 _True replication (first):_ buddy works from the text in the methods section and data freeze files to ensure that the subject list generated is the same.   This is usually <20 lines of code.
   
-_# Technical replication (second):_ buddy looks over RMarkdown to make sure it makes sense, and subject list is reproducible.
+_Technical replication (second):_ buddy looks over RMarkdown to make sure it makes sense, and subject list is reproducible.
 
 
 ### 3. Subject level data.
 Subject level data should always come from the approved data freeze, which ensures that it has been processed reproducible and is replicable.
    
-_Project lead re-replicates a small sub-sample of data._This step is suggested but not required.  In general, it is good practice to know where your data comes from if your name is first on the paper.   This process is aided by using  the study’s processing wiki and github repo.
+_Project lead re-replicates a small sub-sample of data._ This step is suggested but not required.  In general, it is good practice to know where your data comes from if your name is first on the paper.   This process is aided by using  the study’s processing wiki and github repo.
 
-_Replication of additional derivatives._ Some papers require generation of additional derivatives that use data in the data freeze as input.  This step should be written in code, and replicated by buddy using well-commented code.  Data that is broadly useful across projects (e.g., networks, NMF components, etc)  _should then be deposited in the data freeze following replication_, with appropriate additional documentation as needed.
+_Replication of additional derivatives._ Some papers require generation of additional derivatives that use data in the data freeze as input.  This step should be written in code, and replicated by buddy using well-commented code.  Data that is broadly useful across projects (e.g., networks, NMF components, etc) _should then be deposited in the data freeze following replication_, with appropriate additional documentation as needed.
 
 
-### 4. Initial Results.  Once there is an initial finding that will form the basis for a paper, your buddy should replicate it.  This prevents a lot of work going into refining a story and writing a paper when an error has occurred.  This is subjective, so it is incumbent on project lead to be on the lookout for this “main result” as the project evolves.  As before, write the methods paragraph for this so buddy can perform both a true/complete and technical replication.  
+### 4. Initial Results.  
+Once there is an initial finding that will form the basis for a paper, your buddy should replicate it.  This prevents a lot of work going into refining a story and writing a paper when an error has occurred.  This is subjective, so it is incumbent on project lead to be on the lookout for this “main result” as the project evolves.  As before, write the methods paragraph for this so buddy can perform both a true/complete and technical replication.  
 
 _True replication (first):_ analysis result is replicated from methods section with new code written by replication buddy.  This may not be possible for truly complex / novel analytic tools, but that is a special case, and often reflects poor coding / documentation.
 
 _Technical replication (second):_ buddy looks over analysis code (ideally as a RMarkdown file) to make sure it makes sense, and executes it to check that the main result is fully reproducible. Feedback on code readability is key. 
 
 
-### 5. Final Results.  At this point, the paper is approaching final form.  The project lead should have a detailed wiki that allows the replication buddy to perform all steps below with minimal interaction / questions of the lead.  As the wiki and code from the repo will be submitted with the paper, it is critical that this be carefully edited and curated to ensure broad readability. The replication buddy should focus on true replication of one (or more) selected major final findings, technical replication of all findings, and provide detailed comments on code/wikis prior to submission.  
+### 5. Final Results.  
+At this point, the paper is approaching final form.  The project lead should have a detailed wiki that allows the replication buddy to perform all steps below with minimal interaction / questions of the lead.  As the wiki and code from the repo will be submitted with the paper, it is critical that this be carefully edited and curated to ensure broad readability. The replication buddy should focus on true replication of one (or more) selected major final findings, technical replication of all findings, and provide detailed comments on code/wikis prior to submission.  
 
 _Verify input data stability._  It is obvious that replication won't work unless nothing has changed in code used for subject selection or subject-level data processing.  This of course would invalidate the steps taken above.  It is critical for project lead and buddy to jointly verify this, as this is a common source of error.
 
