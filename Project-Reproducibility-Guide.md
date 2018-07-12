@@ -1,4 +1,4 @@
-# BBL Imaging Team Project Reproducibility Guide: Replication Checkpoints
+# BBL Imaging Team Project Reproducibility Guide 
 
 ### 1. Replication buddy. 
 Identify a replication buddy at the start of the project.  This is usually the second or third author.  This is a lot of work, so replication buddy must “buy in” for real, and have approval of their direct supervisor.  The replication buddy should keep a separate folder in the project repo labeled “replicationCode” for all code used in the replication process.
