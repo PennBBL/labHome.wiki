@@ -47,7 +47,7 @@ Before one spends too much time on a project, one should ensure that the necessa
 
 ### 8)	Process & QA imaging data
 
-If data has not already been processed, this is an important and sometimes time-consuming step.  We prefer a highly-structured process for image processing to ensure reproducibility using XCP-based modules whenever possible.  See XCP documentation for further information (this is a bit of a work in progress at the moment). Note that a sub-sample (usually n~10) of subject level data should replicated, and the main subject-level derivatives produced by the pipeline should be placed in a read-only data freeze for the dataset.   For most projects, analyses should only use replicated data that is pulled directly from this data freeze folder. See the[Project Reproducibility Guide](https://github.com/PennBBL/labhome/wiki/Project-Reproducibility-Guide) for more information.  
+If data has not already been processed, this is an important and sometimes time-consuming step.  We prefer a highly-structured process for image processing to ensure reproducibility using XCP-based modules whenever possible.  See XCP documentation for further information (this is a bit of a work in progress at the moment). Note that a sub-sample (usually n~10) of subject level data should replicated, and the main subject-level derivatives produced by the pipeline should be placed in a read-only data freeze for the dataset.   For most projects, analyses should only use replicated data that is pulled directly from this data freeze folder. See the [Project Reproducibility Guide](https://github.com/PennBBL/labhome/wiki/Project-Reproducibility-Guide) for more information.  
 
 
 ### 9)	Clearly define inclusion criteria and construct sample in a reproducible manner
