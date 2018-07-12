@@ -16,17 +16,17 @@ e) trello board (or project board on github if it is a software project) to trac
 f) Zotero (or other) library to track references
 
 
-### 2)	Define initial hypotheses. 
+### 2)	Define initial hypotheses
 
 The ultimate impact of any project is largely determined by the question being asked.  Spending two years chasing down the answer to question that is not very interesting is a recipe for disappointment.  Start broad (“forest”) and try to identify questions at a conceptual (rather than methodological) that are likely to be of broad interest to the field.  It is good to write this down at this stage, even if it is muddy and needs refinement. Strongly consider pre-registration and prospectively identify potential replication datasets.
 
 
-### 3)	Conduct a literature review.
+### 3)	Conduct a literature review
 
 This step is skipped at one’s peril.   Nothing is worse than sitting down to write a paper and then realizing only at that late stage that the question was largely answered by a study you were not aware of.   A literature review also is critically important in sharpening hypotheses in order to maximize the potential impact of the question being asked. As the first author, it is important to internalize that you need to rapidly become the expert on the topic of the project—do not trust your faculty mentor to be aware of all relevant literature.  Often the whole reason for a new project is that it is a new area that the faculty member is not an expert in.  Try to be comprehensive at this stage, and use a reference manager to stay organized.  Reading abstracts and examining figures is a way to rapidly get the sense of a new field.  This broad overview is usually followed by an extremely detailed examination of the most relevant half-dozen articles. All literature reviews should be conducted using a reference management system.  Many in the lab prefer Zotero.
 
 
-### 4)	Sharpen hypotheses and outline testable predictions in an analysis plan.  
+### 4)	Sharpen hypotheses and outline testable predictions in an analysis plan
 
 As noted above, the “what is the question?” is always the most important question.  At this stage, the over-arching hypothesis should be able to be concisely stated.  It is a good idea to literally write this down, as it will appear in the last paragraph of your introduction.   Next, one needs to operationalize how this hypothesis will be tested according to specific predictions that are linked to a defined analytic plan.   It is useful to imagine that everything in the study “works” and you get your dreamt-of results.  What tests do you need to do to generate these results? 
 
@@ -36,12 +36,12 @@ As noted above, the “what is the question?” is always the most important que
 Authorship on papers is a frequent source of conflict in other labs.  The best way to avoid conflict, enhance transparency, and accelerate collaborations is to identify collaborators who will be co-authors on the final paper prospectively. An important q is: Who do you need involved to get this project done?  Explicitly inviting someone to collaborate rather than just peppering them with questions will often help things go smoother.   While the number of collaborators may grow (a bit) as the project develops, most of the time most collaborators are fairly obvious from the beginning.  Do not be afraid to discuss author order on large collaborative projects with the faculty lead (if they do not bring it up prospectively-- which they should).  
 
 
-### 6)	Identify a replication buddy.
+### 6)	Identify a replication buddy
 
 The lab standard is now to release all analysis code.   To ensure reproducibility, all results should be replicated by an independent member of the lab at multiple stages (see below).  The replication buddy should be involved in the project from the beginning, and often is the second author on the paper.  This is a lot of work and should not be taken on lightly; also think ahead for a long project and ensure that the buddy will be present in the lab for the anticipated duration of the project.  See the [Project Reproducibility Guide](https://github.com/PennBBL/labhome/wiki/Project-Reproducibility-Guide) for more information.
 
 
-### 7)	Assess data availability & ensure data access.
+### 7)	Assess data availability & ensure data access
 
 Before one spends too much time on a project, one should ensure that the necessary data is available.  This step arguably should come earlier.  Much of the impact of a paper is determined by the sample size; small samples reduce statistical power and preclude many methods being used.    In particular, pay attention to key subject level variables such as demographics, symptom scores, diagnoses.  If the imaging data has already been processed and QA’d, it is a good to check how big your sample will be after QA (see also “inclusion criteria and sample construction” below).   Finally, note that all projects should receive explicit written approval from the study PI who collected the data prior to beginning.  For the PNC, this includes approval of the data access committee, which meets once per month; please account for this process with regards to timeline / deadlines.  
 
@@ -105,7 +105,7 @@ After months-years of work, you are now ready to submit the paper.   One reminde
 As noted above, it is the lab standard to submit all analysis code (in the form of a github repo) along with the paper.   Please make sure the repo submitted with the paper is cleaned, and does not include old code for parts of the project that did not pan out / were not included in the final manuscript. Including old code is a good way to confuse reviewers and others interested in reproducing your work. One way to do this is to make a new public repo that only uses a subset of code from the original working repo.
 
 
-### 19)	Revise & resubmit / Repeat as needed.
+### 19)	Revise & resubmit / Repeat as needed
 
 Peer review is a slog: there is no way to spin it otherwise.  To use a football analogy, the first submission is like being on the 20-yard line—certainly not the 1-yard line.   Dogged persistence and a thick skin is critical for navigating peer review.   In general, it is almost always better to “show them with data” and perform any additional analyses requested.   Even if rejected, it is generally useful to try to address the reviewers’ comments in the subsequent (new) submission, as it is quite possible you will get the same reviewer at the next journal.   This stage is often the part of the project that requires the most intense work in order to meet revision deadlines.  Quick turn-around for revision and resubmissions is very important to prevent the project from stalling. 
 
