@@ -1,5 +1,3 @@
-STAGES OF A PROJECT
-
 
 ### 1)	Setup the infrastructure
 
