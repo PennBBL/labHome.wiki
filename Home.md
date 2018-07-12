@@ -1,6 +1,6 @@
 ![](http://egenn.github.io/imgs/Penn_BBL_logo_small.png)
 
-Documentation Overview: Where to find things 
+# Documentation Overview: Where to find things 
 
 General:  documentation of general lab procedures and guidelines can be found in the wikis associated with this repository (labHome).
 
