@@ -1,0 +1,17 @@
+Some general guidelines on conference / travel guidelines follow below.  These apply specifically for Satterthwaite trainees and staff (those employed by other faculty should discuss with their faculty mentor).   These are general guidelines (not inflexible rules); please contact me if further discussion is warranted.   
+
+1.  Trainees/staff have a varying base rate of conference funds available based on their primary funding mechanism.  I will provide travel/conf funds (under certain circumstances) to allow each trainee $2k per year in total domestic travel expenses.  Thus, if you receive $500/year in travel support from your program (e.g., NGG), you would be eligible for up to $1500 in additional annual support from me.
+
+2.  To receive travel support, one must have an accepted first-author poster or talk that has not previously been presented.  Re-presentation of a project is usually not contrary to conference rules, but is not eligible for travel funds. 
+
+3.  Data should be in near-final form by time of presentation— i.e., the reported results in the abstract should be what will appear in the paper.   These results should be independently replicated by another member of the team prior to conference submission (see [Project Reproducibility Guide](https://github.com/PennBBL/labhome/wiki/Project-Reproducibility-Guide)).  Note that potential reviewers often will be interested in the poster at a conference; it is poor form for results to change dramatically from the poster to the paper.
+
+4.  If there is a travel award available for the conference, one _must_ apply for it in order to be eligible for travel funds.   Note that the deadline for these awards is often far ahead of of the abstract deadline. This is particularly relevant for OHBM, and often is the only mechanism for international travel (see below)
+
+5.  Final abstracts (with replicated results) need to be submitted to me **10d** before conference deadline, in order to allow me to review (3d) and then give co-authors _1 week_ to review abstract.
+
+6.  Before becoming eligible for a subsequent round of support for a new project, the paper associated with the previously-presented poster must be submitted for publication.  
+
+7.  International travel cannot be billed to federal grants except under special circumstances; thus international travel (usually, OHBM) merits additional discussion with me and is generally requires a higher bar in terms of conference fit and potential impact.  Anyone proposing international travel at OHBM must apply for the travel award.
+
+
