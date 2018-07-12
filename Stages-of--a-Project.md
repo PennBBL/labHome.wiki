@@ -2,6 +2,7 @@
 ### 1)	Setup the infrastructure
 
 _In our lab every project has a:_
+
 a) project folder on the filesystem (`jux` at present)
 
 b) slack channel
