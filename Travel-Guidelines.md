@@ -14,4 +14,5 @@ Some general guidelines on conference / travel guidelines follow below.  These a
 
 7.  International travel cannot be billed to federal grants except under special circumstances; thus international travel (usually, OHBM) merits additional discussion with me and is generally requires a higher bar in terms of conference fit and potential impact.  Anyone proposing international travel at OHBM must apply for the travel award.
 
+8.  Please submit receipts _immediately_ after the trip. Delayed submission can risk the ability to receive reimbursement due to strict university/federal regulations, which is a bureaucratic process.
 
