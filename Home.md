@@ -2,7 +2,7 @@
 
 # Documentation Overview: Where to find things 
 
-General:  documentation of general lab procedures and guidelines can be found in the wikis associated with this repository (labHome).  See the sidebar on the right of this page.
+General:  documentation of general lab procedures and guidelines can be found in the wikis associated with this repository (`labHome`).  See the sidebar on the right of this page. 
 
 [Tutorials](https://github.com/PennBBL/tutorials/wiki): in this wiki find advice about specific practices or analyses.  All tutorials include a wiki, code, and example data.   
 
