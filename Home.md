@@ -12,4 +12,4 @@ Study Repositories: studies usually include many different imaging modalities.  
 
 [Utilities](https://github.com/PennBBL/utils/wiki): the utils repo is now in legacy but still contains a bit of useful wikis and code.
 
-If you notice other topics that you wish were better documented, please add them to the wishlist [here](https://github.com/PennBBL/labHome/wiki/Lab-Documentation-Wishlist).  Note that the tutorial page has it's own dedicated [wishlist](https://github.com/PennBBL/tutorials/wiki/Tutorial-wishlist)
+If you notice other topics that you wish were better documented, please add them to the wishlist [here](https://github.com/PennBBL/labHome/wiki/Lab-Documentation-Wishlist).  Note that the tutorial page has it's own dedicated [wishlist](https://github.com/PennBBL/tutorials/wiki/Tutorial-wishlist)-- add to it if you see something that is not well documented!
