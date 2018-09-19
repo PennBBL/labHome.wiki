@@ -38,6 +38,8 @@ Here are some tutorials which are [well reviewed](http://wiki.bash-hackers.org/s
 
 * [SWcarpentry](http://swcarpentry.github.io/shell-novice/)
 
+*[Ryan's tutorials])(https://ryanstutorials.net/bash-scripting-tutorial/)
+
 # R <a name="r"></a><img src=https://www.rstudio.com/wp-content/uploads/2014/06/RStudio-Ball.png width="48">
 
 Increasingly we try to do all of our data analysis in R.
