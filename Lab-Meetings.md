@@ -8,7 +8,7 @@ _Work in progress._  These occur typically twice a month.  In general, each lab 
 
 _Quarterly update_.  This is a format to allow everyone in the lab to keep track of ongoing projects, and encourage collaboration.  See the dedicated [wiki](https://github.com/PennBBL/labHome/wiki/Lab-Meetings:-%22Quarterly-Update%22) for more information.
 
-_Informatics and pipeline updates._  These occur once a quarter, and typically are focused on new initiatives (now lead by @cieslak & @zizu) regarding analysis and informatics infrastructure initiatives. We also will review the current "state of the data" (i.e., raw / processed / qa'd / replicated) for active studies / datasets.
+_Informatics and pipeline updates._  These occur once a semester, and typically are focused on new initiatives (now lead by @cieslak & @zizu) regarding analysis and informatics infrastructure initiatives. We also will review the current "state of the data" (i.e., raw / processed / qa'd / replicated) for active studies / datasets.
 
 _Journal club._  This occurs on an irregular schedule, and usually focuses on an important article that may guide new projects or a change in practice. In general, each lab member should expect to lead journal club 1x/ year. A slide deck describing the article, displaying major results, and key questions is suggested.  _All_ lab members are expected to read the article prior to journal club.
 
