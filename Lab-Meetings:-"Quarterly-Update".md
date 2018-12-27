@@ -1,6 +1,6 @@
 ## Summary
 
-Once a month, in the weekly analysis meeting, we do "the monthly updates".   This is an opportunity for us all to stay on the same page regarding what projects are going on in the lab. Each lab member has about 3-5 minutes to present a single slide describing what they have been most focused on in the past month.  If you are managing several projects, choose one to focus on (but it is ok to allude briefly to the others).   
+Once a month, in the weekly analysis meeting, we do "the quarterly updates".   This is an opportunity for us all to stay on the same page regarding what projects are going on in the lab. Each lab member has about 3-5 minutes to present a single slide describing what they have been most focused on in the past month.  If you are managing several projects, choose one to focus on (but it is ok to allude briefly to the others).   
 
 ### Goals  
 
