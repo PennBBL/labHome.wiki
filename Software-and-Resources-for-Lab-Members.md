@@ -14,6 +14,8 @@ Analysis team communication occurs on [Slack](https://slack.com/), a messaging s
 
 There are lots of good ones out there.  Ask for an invite to the BBL's private repos.  
 
+Would start [here](https://github.com/PennBBL/labHome/wiki/Github-BBL-Intro)for @arosen's summary
+
 For tutorials, see this [page](https://www.atlassian.com/git/).
 
 Also check out this list [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
