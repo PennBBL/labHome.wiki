@@ -16,3 +16,5 @@ Some general guidelines on conference / travel guidelines follow below.  These a
 
 8.  Please submit receipts _immediately_ after the trip. Delayed submission can risk the ability to receive reimbursement due to strict university/federal regulations, which is a bureaucratic process.
 
+10. Conference travel is a privilege, and is dependent upon both funding and being a positive team member of the lab. This includes supporting colleagues in collaborative projects, testing software, writing documentation, and regular attendance at lab meetings & the Thursday seminar series.   
+
