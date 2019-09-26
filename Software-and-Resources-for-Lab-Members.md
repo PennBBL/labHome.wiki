@@ -20,6 +20,7 @@ For tutorials, see this [page](https://www.atlassian.com/git/).
 
 Also check out this list [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
 
+A visual tutorial here: https://zenodo.org/record/3369466#.XYym_udKhbV
 
 Also check out egenn's excellent presentation [here](https://github.com/PennBBL/utils/blob/master/GitHubIntro_GennatasED.pdf)
 
